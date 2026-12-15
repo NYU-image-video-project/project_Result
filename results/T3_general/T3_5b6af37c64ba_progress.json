@@ -1,0 +1,103 @@
+{
+  "completed_subject_setting_runs": [
+    {
+      "subject": 1,
+      "grid_id": "G01",
+      "run_directory": "20261115_025746_180564_d49d7877dd"
+    },
+    {
+      "subject": 1,
+      "grid_id": "G04",
+      "run_directory": "20261115_030346_217587_02ae945f64"
+    },
+    {
+      "subject": 2,
+      "grid_id": "G01",
+      "run_directory": "20261115_031018_733671_e177c2378e"
+    },
+    {
+      "subject": 2,
+      "grid_id": "G04",
+      "run_directory": "20261115_031629_878137_4341a4b9ba"
+    },
+    {
+      "subject": 3,
+      "grid_id": "G01",
+      "run_directory": "20261115_032256_322315_9b1d039681"
+    },
+    {
+      "subject": 3,
+      "grid_id": "G04",
+      "run_directory": "20261115_032823_412799_c44487cd72"
+    },
+    {
+      "subject": 4,
+      "grid_id": "G01",
+      "run_directory": "20261115_033507_901257_2abb8e89c0"
+    },
+    {
+      "subject": 4,
+      "grid_id": "G04",
+      "run_directory": "20261115_033959_739808_93a24252f7"
+    },
+    {
+      "subject": 5,
+      "grid_id": "G01",
+      "run_directory": "20261115_034511_694551_0254c9a8d1"
+    },
+    {
+      "subject": 5,
+      "grid_id": "G04",
+      "run_directory": "20261115_035111_360372_9db9b9a017"
+    }
+  ],
+  "fits_completed": 180,
+  "current_subject": 5,
+  "current_grid_id": "G04",
+  "condition": null,
+  "seed": null,
+  "epoch": null,
+  "phase": "complete",
+  "task_id": "T3",
+  "stage": "caption_quality_comparison",
+  "utc": "2026-11-15T03:57:31.208074+00:00",
+  "study_key": "5b6af37c64ba",
+  "subjects": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "t3_subjects": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "total_subject_setting_runs": 10,
+  "total_fits": 180,
+  "official_test_evaluated": false,
+  "dropout": 0.4,
+  "weight_decay": 0.01,
+  "max_epochs": 80,
+  "current_run_directory": "20261115_035111_360372_9db9b9a017",
+  "loss": 3.6018800735473633,
+  "best_validation_R1": 0.115,
+  "run_directories": [
+    "20261115_025746_180564_d49d7877dd",
+    "20261115_030346_217587_02ae945f64",
+    "20261115_031018_733671_e177c2378e",
+    "20261115_031629_878137_4341a4b9ba",
+    "20261115_032256_322315_9b1d039681",
+    "20261115_032823_412799_c44487cd72",
+    "20261115_033507_901257_2abb8e89c0",
+    "20261115_033959_739808_93a24252f7",
+    "20261115_034511_694551_0254c9a8d1",
+    "20261115_035111_360372_9db9b9a017"
+  ],
+  "t3_status": "t3_complete",
+  "t3_wall_seconds": 4997.562447188,
+  "backup_manifest": "T3_general/T3_5b6af37c64ba_backup_manifest.json"
+}

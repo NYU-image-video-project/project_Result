@@ -1,0 +1,87 @@
+{
+  "task_id": "T9",
+  "partition": "validation",
+  "source_task": "T2",
+  "source_study": "2cd003b6b7db",
+  "source_backup_sha256": "9c593fe42b5851027498bc48d132358b863aa65cf337efe8fda7a82798dd2982",
+  "training_definitions_study": "5b6af37c64ba",
+  "training_definitions_backup_sha256": "51481aed6b4913e6087305a93f43f75165fefb4a768d8b9dbd975601ff74984e",
+  "runner_sha256": "9b50ea298cb6fe38c6fe58ab123da460bcdbbc9f2b3603431efaac9655a89b45",
+  "subjects": [
+    1
+  ],
+  "conditions": [
+    "image_only",
+    "caption_only",
+    "joint_caption",
+    "joint_class"
+  ],
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "grid_id": "G01",
+  "encoder": "mlp",
+  "runtime": {
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "precision": "torch.bfloat16",
+    "python": "3.9.18 (main, Sep 11 2023, 13:41:44) \n[GCC 11.2.0]",
+    "torch": "2.7.1+cu126",
+    "cuda": "12.6",
+    "numpy": "2.0.2"
+  },
+  "cnn_runtime": {
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "precision": "torch.bfloat16",
+    "python": "3.9.18 (main, Sep 11 2023, 13:41:44) \n[GCC 11.2.0]",
+    "torch": "2.7.1+cu126",
+    "torchvision": "0.22.1+cu126",
+    "open_clip_torch": "3.3.0",
+    "transformers": "4.57.6",
+    "huggingface_hub": "0.36.2",
+    "numpy": "2.0.2"
+  },
+  "source_protocols": {
+    "1": "f898cbdc8eb1c434a869d183a1407df188459889dab3bf133a5c44d4c1bebc11"
+  },
+  "source_config": {
+    "implementation_version": "project-v3-T2",
+    "split_seed": 2026,
+    "n_train_concepts": 1454,
+    "n_val_concepts": 200,
+    "seeds": [
+      2026,
+      2027,
+      2028
+    ],
+    "tmin": 0.0,
+    "tmax": 0.8,
+    "encoder": "cnn",
+    "eeg_width": 32,
+    "dropout": 0.25,
+    "batch_size": 256,
+    "epochs": 80,
+    "min_epochs": 30,
+    "eval_every": 5,
+    "patience_checks": 5,
+    "lr": 0.001,
+    "min_lr": 1e-05,
+    "weight_decay": 0.001,
+    "temperature": 0.07,
+    "grad_clip": 1.0,
+    "clip_model": "ViT-B-32",
+    "clip_repo": "laion/CLIP-ViT-B-32-laion2B-s34B-b79K",
+    "clip_revision": "1a25a446712ba5ee05982a381eed697ef9b435cf",
+    "captioner": "blip",
+    "blip_revision": "82a37760796d32b1411fe092ab5d4e227313294b",
+    "blip2_revision": "0eb0d3b46c14c1f8c7680bca2693baafdb90bb28",
+    "caption_max_new_tokens": 24,
+    "clip_batch_size": 64,
+    "caption_batch_size": 32,
+    "feature_workers": 0
+  },
+  "official_test_evaluated": false,
+  "status": "complete",
+  "fits_completed": 12
+}

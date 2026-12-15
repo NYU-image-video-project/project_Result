@@ -1,0 +1,17 @@
+{
+  "completed_grid_ids": [],
+  "fits_completed": 0,
+  "current_grid_id": null,
+  "condition": null,
+  "seed": null,
+  "epoch": null,
+  "phase": "failed",
+  "task_id": "T2",
+  "utc": "2026-11-14T20:04:26.215572+00:00",
+  "study_key": "0fec4844727f",
+  "subject": 1,
+  "total_grids": 6,
+  "total_fits": 72,
+  "official_test_evaluated": false,
+  "error": "OSError(\"Can't load image processor for 'Salesforce/blip-image-captioning-base'. If you were trying to load it from 'https://huggingface.co/models', make sure you don't have a local directory with the same name. Otherwise, make sure 'Salesforce/blip-image-captioning-base' is the correct path to a directory containing a preprocessor_config.json file\")"
+}

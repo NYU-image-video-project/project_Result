@@ -1,0 +1,8 @@
+{
+  "utc": "2026-11-14T23:55:49.351059+00:00",
+  "subject": 3,
+  "task_id": "T2",
+  "grid_id": "G04",
+  "slurm_job_id": "32453",
+  "work_dir": "/scratch/hw3961/eeg_project"
+}

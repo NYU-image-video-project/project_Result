@@ -1,0 +1,90 @@
+{
+  "completed_subject_grid_runs": [
+    {
+      "subject": 2,
+      "grid_id": "G01",
+      "run_directory": "20261114_234145_218172_6b92e12e5b"
+    },
+    {
+      "subject": 2,
+      "grid_id": "G04",
+      "run_directory": "20261114_234546_696837_17328fd72f"
+    },
+    {
+      "subject": 3,
+      "grid_id": "G01",
+      "run_directory": "20261114_235118_319708_8ab91a2b32"
+    },
+    {
+      "subject": 3,
+      "grid_id": "G04",
+      "run_directory": "20261114_235549_333660_a35cde2786"
+    },
+    {
+      "subject": 4,
+      "grid_id": "G01",
+      "run_directory": "20261115_000119_451736_71931d2ffc"
+    },
+    {
+      "subject": 4,
+      "grid_id": "G04",
+      "run_directory": "20261115_000454_452503_58a70d0169"
+    },
+    {
+      "subject": 5,
+      "grid_id": "G01",
+      "run_directory": "20261115_000954_151561_bef2c56d64"
+    },
+    {
+      "subject": 5,
+      "grid_id": "G04",
+      "run_directory": "20261115_001425_501160_7bc57459f4"
+    }
+  ],
+  "fits_completed": 96,
+  "current_subject": 5,
+  "current_grid_id": "G04",
+  "condition": null,
+  "seed": null,
+  "epoch": null,
+  "phase": "complete",
+  "task_id": "T2",
+  "stage": "cross_subject_confirmation",
+  "utc": "2026-11-15T00:19:04.932614+00:00",
+  "study_key": "b42f1061a87e",
+  "subjects": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "confirmation_subjects": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "total_subject_grid_runs": 8,
+  "total_fits": 96,
+  "official_test_evaluated": false,
+  "dropout": 0.4,
+  "weight_decay": 0.01,
+  "max_epochs": 80,
+  "current_run_directory": "20261115_001425_501160_7bc57459f4",
+  "loss": 3.8183605670928955,
+  "best_validation_R1": 0.095,
+  "run_directories": [
+    "20261114_234145_218172_6b92e12e5b",
+    "20261114_234546_696837_17328fd72f",
+    "20261114_235118_319708_8ab91a2b32",
+    "20261114_235549_333660_a35cde2786",
+    "20261115_000119_451736_71931d2ffc",
+    "20261115_000454_452503_58a70d0169",
+    "20261115_000954_151561_bef2c56d64",
+    "20261115_001425_501160_7bc57459f4"
+  ],
+  "candidate_grid_id": "G04",
+  "confirmation_status": "confirmation_complete",
+  "confirmation_wall_seconds": 2361.233947908,
+  "backup_manifest": "T2_general/T2_confirm_b42f1061a87e_backup_manifest.json"
+}

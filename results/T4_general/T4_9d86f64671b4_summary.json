@@ -1,0 +1,69 @@
+{
+  "status": "complete",
+  "task_id": "T4",
+  "version": "t4-error-analysis-v1",
+  "key": "9d86f64671b4",
+  "input": {
+    "study": "5b6af37c64ba",
+    "fits": 180,
+    "subjects": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "settings": [
+      "G01",
+      "G04"
+    ],
+    "conditions": [
+      "image_only",
+      "caption_only",
+      "joint_caption",
+      "joint_class",
+      "caption_only_blip2",
+      "joint_caption_blip2"
+    ],
+    "queries": 200,
+    "images_sha256_checked": 200,
+    "category_coverage": {
+      "cat27": 139,
+      "cat53": 154
+    }
+  },
+  "features": {
+    "low_level": [
+      "colour",
+      "shape",
+      "layout",
+      "border"
+    ],
+    "reference": [
+      "clip"
+    ],
+    "semantic": [
+      "cat27",
+      "cat53"
+    ],
+    "scale_for_z_units": {
+      "colour": 0.12219142177686171,
+      "shape": 0.09267256483895252,
+      "layout": 0.22375900088806083,
+      "border": 0.19405220794940123,
+      "clip": 0.08868738721707135,
+      "cat27": 0.30356723513641154,
+      "cat53": 0.28492633445892657
+    }
+  },
+  "method": {
+    "analysis_A": "Rank-1 errors: similarity(query, retrieved) minus mean similarity to the 199 wrong gallery images; reported in units of the feature's pairwise SD",
+    "analysis_B": "Spearman correlation over the 199 wrong gallery images between model scores and each similarity; condition minus image_only contrasts",
+    "analysis_C": "per-query standardized OLS of scores on CLIP, colour, shape, border and cat27 similarity (labelled queries only); coefficients averaged over seeds",
+    "inference": "seed average within subject; T5 crossed bootstrap ratio estimator; robust = Holm bootstrap and subject t-test both < 0.05",
+    "replicates": 10000,
+    "seed": 2026
+  },
+  "official_test_evaluated": false,
+  "note": "Exploratory, validation only. One image per concept in the gallery; features are correlated with each other and with CLIP similarity (see feature_intercorrelation)."
+}

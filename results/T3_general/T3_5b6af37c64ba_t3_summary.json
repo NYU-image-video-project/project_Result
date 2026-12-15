@@ -1,0 +1,409 @@
+{
+  "status": "t3_complete",
+  "task_id": "T3",
+  "stage": "caption_quality_comparison",
+  "study_key": "5b6af37c64ba",
+  "subjects": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "required_subjects": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "subjects_pending": [],
+  "fits_completed": 180,
+  "settings": [
+    {
+      "grid_id": "G01",
+      "index": 1,
+      "dropout": 0.25,
+      "weight_decay": 0.001
+    },
+    {
+      "grid_id": "G04",
+      "index": 2,
+      "dropout": 0.4,
+      "weight_decay": 0.01
+    }
+  ],
+  "setting_source": {
+    "study_key": "b42f1061a87e",
+    "source_file": "results/T2_general/T2_confirm_b42f1061a87e_confirmation_summary.json",
+    "baseline_grid_id": "G01",
+    "candidate_grid_id": "G04",
+    "G01": {
+      "dropout": 0.25,
+      "weight_decay": 0.001
+    },
+    "G04": {
+      "dropout": 0.4,
+      "weight_decay": 0.01
+    },
+    "t2_decision": "pending_T3_T5_and_joint_protocol_review",
+    "note": "Both fixed settings are run and reported separately; no hyperparameter choice is made in T3."
+  },
+  "conditions": [
+    "image_only",
+    "caption_only",
+    "joint_caption",
+    "joint_class",
+    "caption_only_blip2",
+    "joint_caption_blip2"
+  ],
+  "condition_targets": {
+    "image_only": [
+      [
+        "image",
+        1.0
+      ]
+    ],
+    "caption_only": [
+      [
+        "caption",
+        1.0
+      ]
+    ],
+    "joint_caption": [
+      [
+        "image",
+        0.5
+      ],
+      [
+        "caption",
+        0.5
+      ]
+    ],
+    "joint_class": [
+      [
+        "image",
+        0.5
+      ],
+      [
+        "class",
+        0.5
+      ]
+    ],
+    "caption_only_blip2": [
+      [
+        "caption_blip2",
+        1.0
+      ]
+    ],
+    "joint_caption_blip2": [
+      [
+        "image",
+        0.5
+      ],
+      [
+        "caption_blip2",
+        0.5
+      ]
+    ]
+  },
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "condition_means_by_setting": {
+    "G01": {
+      "image_only": {
+        "R@1": 0.15566666666666668,
+        "R@5": 0.37366666666666665,
+        "MRR": 0.2669417066947072
+      },
+      "caption_only": {
+        "R@1": 0.08166666666666667,
+        "R@5": 0.231,
+        "MRR": 0.1707040965045175
+      },
+      "joint_caption": {
+        "R@1": 0.13833333333333334,
+        "R@5": 0.3393333333333334,
+        "MRR": 0.2484761243702211
+      },
+      "joint_class": {
+        "R@1": 0.136,
+        "R@5": 0.33999999999999997,
+        "MRR": 0.2425987044547532
+      },
+      "caption_only_blip2": {
+        "R@1": 0.08633333333333333,
+        "R@5": 0.24033333333333334,
+        "MRR": 0.17734795957494165
+      },
+      "joint_caption_blip2": {
+        "R@1": 0.144,
+        "R@5": 0.352,
+        "MRR": 0.25176629596543476
+      }
+    },
+    "G04": {
+      "image_only": {
+        "R@1": 0.15966666666666668,
+        "R@5": 0.38266666666666665,
+        "MRR": 0.27290487036770994
+      },
+      "caption_only": {
+        "R@1": 0.08133333333333334,
+        "R@5": 0.23700000000000002,
+        "MRR": 0.17155876995507352
+      },
+      "joint_caption": {
+        "R@1": 0.14066666666666666,
+        "R@5": 0.354,
+        "MRR": 0.2515996459801566
+      },
+      "joint_class": {
+        "R@1": 0.13933333333333334,
+        "R@5": 0.3466666666666666,
+        "MRR": 0.2476700870389243
+      },
+      "caption_only_blip2": {
+        "R@1": 0.08666666666666667,
+        "R@5": 0.24333333333333332,
+        "MRR": 0.17816325942650718
+      },
+      "joint_caption_blip2": {
+        "R@1": 0.15066666666666667,
+        "R@5": 0.35866666666666663,
+        "MRR": 0.2582888398435003
+      }
+    }
+  },
+  "contrasts_by_setting": {
+    "G01": {
+      "C1": {
+        "treatment": "joint_caption_blip2",
+        "reference": "joint_caption",
+        "delta_MRR_subject_mean": 0.0032901715952136355,
+        "delta_MRR_subject_std": 0.004397265540786747,
+        "delta_R@1_subject_mean": 0.005666666666666665,
+        "delta_R@5_subject_mean": 0.01266666666666666,
+        "subjects": 5,
+        "subjects_positive_MRR": 4,
+        "subjects_negative_MRR": 1
+      },
+      "C2": {
+        "treatment": "caption_only_blip2",
+        "reference": "caption_only",
+        "delta_MRR_subject_mean": 0.006643863070424155,
+        "delta_MRR_subject_std": 0.009463255386524799,
+        "delta_R@1_subject_mean": 0.004666666666666666,
+        "delta_R@5_subject_mean": 0.009333333333333338,
+        "subjects": 5,
+        "subjects_positive_MRR": 4,
+        "subjects_negative_MRR": 1
+      },
+      "C3": {
+        "treatment": "joint_caption_blip2",
+        "reference": "image_only",
+        "delta_MRR_subject_mean": -0.015175410729272424,
+        "delta_MRR_subject_std": 0.0117122086496601,
+        "delta_R@1_subject_mean": -0.011666666666666664,
+        "delta_R@5_subject_mean": -0.02166666666666667,
+        "subjects": 5,
+        "subjects_positive_MRR": 0,
+        "subjects_negative_MRR": 5
+      },
+      "C4": {
+        "treatment": "joint_caption_blip2",
+        "reference": "joint_class",
+        "delta_MRR_subject_mean": 0.009167591510681559,
+        "delta_MRR_subject_std": 0.0056391782754743785,
+        "delta_R@1_subject_mean": 0.007999999999999997,
+        "delta_R@5_subject_mean": 0.011999999999999995,
+        "subjects": 5,
+        "subjects_positive_MRR": 5,
+        "subjects_negative_MRR": 0
+      },
+      "C5": {
+        "treatment": "joint_caption",
+        "reference": "image_only",
+        "delta_MRR_subject_mean": -0.018465582324486057,
+        "delta_MRR_subject_std": 0.007987120712016698,
+        "delta_R@1_subject_mean": -0.017333333333333333,
+        "delta_R@5_subject_mean": -0.034333333333333334,
+        "subjects": 5,
+        "subjects_positive_MRR": 0,
+        "subjects_negative_MRR": 5
+      },
+      "C6": {
+        "treatment": "joint_class",
+        "reference": "image_only",
+        "delta_MRR_subject_mean": -0.024343002239953983,
+        "delta_MRR_subject_std": 0.012059185767611846,
+        "delta_R@1_subject_mean": -0.019666666666666662,
+        "delta_R@5_subject_mean": -0.033666666666666664,
+        "subjects": 5,
+        "subjects_positive_MRR": 0,
+        "subjects_negative_MRR": 5
+      }
+    },
+    "G04": {
+      "C1": {
+        "treatment": "joint_caption_blip2",
+        "reference": "joint_caption",
+        "delta_MRR_subject_mean": 0.00668919386334373,
+        "delta_MRR_subject_std": 0.009574413645791858,
+        "delta_R@1_subject_mean": 0.010000000000000005,
+        "delta_R@5_subject_mean": 0.004666666666666667,
+        "subjects": 5,
+        "subjects_positive_MRR": 4,
+        "subjects_negative_MRR": 1
+      },
+      "C2": {
+        "treatment": "caption_only_blip2",
+        "reference": "caption_only",
+        "delta_MRR_subject_mean": 0.006604489471433631,
+        "delta_MRR_subject_std": 0.006892132245495841,
+        "delta_R@1_subject_mean": 0.005333333333333334,
+        "delta_R@5_subject_mean": 0.006333333333333334,
+        "subjects": 5,
+        "subjects_positive_MRR": 5,
+        "subjects_negative_MRR": 0
+      },
+      "C3": {
+        "treatment": "joint_caption_blip2",
+        "reference": "image_only",
+        "delta_MRR_subject_mean": -0.014616030524209608,
+        "delta_MRR_subject_std": 0.010160738021012238,
+        "delta_R@1_subject_mean": -0.009,
+        "delta_R@5_subject_mean": -0.024,
+        "subjects": 5,
+        "subjects_positive_MRR": 0,
+        "subjects_negative_MRR": 5
+      },
+      "C4": {
+        "treatment": "joint_caption_blip2",
+        "reference": "joint_class",
+        "delta_MRR_subject_mean": 0.01061875280457601,
+        "delta_MRR_subject_std": 0.005348821763789992,
+        "delta_R@1_subject_mean": 0.011333333333333338,
+        "delta_R@5_subject_mean": 0.012000000000000004,
+        "subjects": 5,
+        "subjects_positive_MRR": 5,
+        "subjects_negative_MRR": 0
+      },
+      "C5": {
+        "treatment": "joint_caption",
+        "reference": "image_only",
+        "delta_MRR_subject_mean": -0.02130522438755334,
+        "delta_MRR_subject_std": 0.009354700046350488,
+        "delta_R@1_subject_mean": -0.019000000000000006,
+        "delta_R@5_subject_mean": -0.028666666666666674,
+        "subjects": 5,
+        "subjects_positive_MRR": 0,
+        "subjects_negative_MRR": 5
+      },
+      "C6": {
+        "treatment": "joint_class",
+        "reference": "image_only",
+        "delta_MRR_subject_mean": -0.025234783328785614,
+        "delta_MRR_subject_std": 0.008478147269859015,
+        "delta_R@1_subject_mean": -0.020333333333333335,
+        "delta_R@5_subject_mean": -0.036000000000000004,
+        "subjects": 5,
+        "subjects_positive_MRR": 0,
+        "subjects_negative_MRR": 5
+      }
+    }
+  },
+  "contrast_definitions": [
+    {
+      "contrast_id": "C1",
+      "treatment": "joint_caption_blip2",
+      "reference": "joint_caption",
+      "role": "primary: caption quality within joint supervision"
+    },
+    {
+      "contrast_id": "C2",
+      "treatment": "caption_only_blip2",
+      "reference": "caption_only",
+      "role": "primary: caption quality as the only target"
+    },
+    {
+      "contrast_id": "C3",
+      "treatment": "joint_caption_blip2",
+      "reference": "image_only",
+      "role": "can better captions beat image-only supervision"
+    },
+    {
+      "contrast_id": "C4",
+      "treatment": "joint_caption_blip2",
+      "reference": "joint_class",
+      "role": "BLIP-2 captions versus class names"
+    },
+    {
+      "contrast_id": "C5",
+      "treatment": "joint_caption",
+      "reference": "image_only",
+      "role": "contemporary replication of T1/T2"
+    },
+    {
+      "contrast_id": "C6",
+      "treatment": "joint_class",
+      "reference": "image_only",
+      "role": "contemporary replication of T1/T2"
+    }
+  ],
+  "automatic_caption_check": {
+    "images": 14540,
+    "audit_key": "dee853e178c0",
+    "caption_keys": {
+      "blip": "5e6fb2b8f9caff024f610ced12f168b62939b204ab64607a77d9c1f9821bf738",
+      "blip2": "71ecb62b9c93fb8549c3522154e017823891431f5640970961dcf8d720eca8ad"
+    },
+    "rule": "caption contains the THINGS concept name (name hit) or its final noun (head hit) as a whole word, allowing simple plurals; synonyms and hypernyms count as misses",
+    "note": "Crude lexical check; 10 images per concept are not independent. The blinded manual audit is primary.",
+    "blip_name_hit_rate": 0.428060522696011,
+    "blip_name_hit_95ci_wilson": [
+      0.4200380185392107,
+      0.4361210295414995
+    ],
+    "blip_head_hit_rate": 0.45247592847317747,
+    "blip_head_hit_95ci_wilson": [
+      0.44439922839566953,
+      0.4605777335773426
+    ],
+    "blip_mean_words": 9.006740027510316,
+    "blip_unique_fraction": 0.900343878954608,
+    "blip2_name_hit_rate": 0.630949105914718,
+    "blip2_name_hit_95ci_wilson": [
+      0.6230720451610521,
+      0.6387569916021674
+    ],
+    "blip2_head_hit_rate": 0.6572214580467676,
+    "blip2_head_hit_95ci_wilson": [
+      0.6494659691379819,
+      0.6648938932783627
+    ],
+    "blip2_mean_words": 8.335075653370014,
+    "blip2_unique_fraction": 0.9542640990371389,
+    "name_hit_only_blip": 478,
+    "name_hit_only_blip2": 3428,
+    "name_hit_mcnemar_exact_p": 0.0,
+    "head_hit_only_blip": 477,
+    "head_hit_only_blip2": 3454,
+    "head_hit_mcnemar_exact_p": 0.0
+  },
+  "manual_caption_audit": {
+    "status": "pending",
+    "directory": "T3_general/T3_caption_audit_dee853e178c0",
+    "scoring": "python tools/score_caption_audit.py --audit-dir <directory> --ratings <files>"
+  },
+  "comparison_rule": "G01 and G04 reported separately; each contrast is treatment minus reference paired by subject/setting/seed; average 3 seeds within each subject, then subjects equally",
+  "checkpoint_rule": "validation image-gallery R@1; MRR tie-breaker (same rule as T1 and T2)",
+  "official_test_evaluated": false,
+  "frozen_for_final_test": false,
+  "statistical_significance_assessed": false,
+  "decision": "pending_manual_caption_audit_and_T5",
+  "note": "Descriptive validation results only. C1/C2 can be read as an effect of caption quality only if the manual audit confirms BLIP-2 captions are more accurate. SD is not a confidence interval."
+}

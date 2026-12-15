@@ -1,0 +1,81 @@
+{
+  "status": "confirmation_complete",
+  "task_id": "T2",
+  "stage": "cross_subject_confirmation",
+  "study_key": "b42f1061a87e",
+  "subjects": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "required_confirmation_subjects": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "confirmation_subjects_pending": [],
+  "fits_completed": 96,
+  "baseline_grid_id": "G01",
+  "candidate_grid_id": "G04",
+  "preselected_candidate_source": {
+    "study_key": "2cd003b6b7db",
+    "selection_subject": 1,
+    "selected_grid_id": "G04",
+    "source_file": "results/T2_general/T2_2cd003b6b7db_selected_config.json",
+    "source_sha256": "372b6260eca22088a409259c7feeb356ffd7dca2bf16954102b248a03fd218d8",
+    "source_build_sha256": "d02781484fc4744c57985160d4f1379e1f0bc71930cc71315e30490a4ecbfb22",
+    "dropout": 0.4,
+    "weight_decay": 0.01,
+    "selection_rule": "maximize mean of the 4 condition-wise validation MRR means, each over all 3 seeds",
+    "sub01_baseline_MRR": 0.24039429779910815,
+    "sub01_candidate_MRR": 0.24877543615694336,
+    "note": "Provenance only. G01/G04 are fixed before confirmation; sub-01 scores are excluded from confirmation summaries."
+  },
+  "settings": [
+    {
+      "grid_id": "G01",
+      "index": 1,
+      "dropout": 0.25,
+      "weight_decay": 0.001
+    },
+    {
+      "grid_id": "G04",
+      "index": 2,
+      "dropout": 0.4,
+      "weight_decay": 0.01
+    }
+  ],
+  "conditions": [
+    "image_only",
+    "caption_only",
+    "joint_caption",
+    "joint_class"
+  ],
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "baseline_MRR_subject_mean": 0.22966529953241313,
+  "candidate_MRR_subject_mean": 0.23372782285338933,
+  "paired_delta_MRR_subject_mean": 0.004062523320976237,
+  "paired_delta_MRR_subject_std": 0.0049224107296574815,
+  "paired_delta_MRR_by_subject": {
+    "sub-02": 0.005223410577518073,
+    "sub-03": 0.00962605304596778,
+    "sub-04": -0.0022813766427893234,
+    "sub-05": 0.0036820063032084183
+  },
+  "subjects_with_positive_delta": 3,
+  "subjects_with_negative_delta": 1,
+  "subjects_with_tied_delta": 0,
+  "comparison_rule": "fixed G04 minus contemporary G01; average 3 seeds within each condition, then 4 conditions within each subject, then subjects equally",
+  "checkpoint_rule": "validation image-gallery R@1; MRR tie-breaker (same rule as T1 and sub-01 T2)",
+  "official_test_evaluated": false,
+  "frozen_for_final_test": false,
+  "statistical_significance_assessed": false,
+  "decision": "pending_T3_T5_and_joint_protocol_review",
+  "note": "G04 was preselected on sub-01. This is a fixed paired confirmation, not another grid search. Report subjects separately and average seeds within subjects. SD is not a confidence interval; no automatic adoption, final-test evaluation or hyperparameter reselection is performed."
+}

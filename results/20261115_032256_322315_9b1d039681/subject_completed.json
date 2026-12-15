@@ -1,0 +1,9 @@
+{
+  "task_id": "T3",
+  "grid_id": "G01",
+  "subject": 3,
+  "protocol_key": "9b1d039681ebef3f3c8086d915e28310fde2ff0ed6780d84793b10dcbe3d5ecf",
+  "fits_completed": 18,
+  "subject_wall_seconds_this_invocation": 326.71387116000005,
+  "official_test_evaluated": false
+}

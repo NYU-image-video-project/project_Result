@@ -1,0 +1,40 @@
+{
+  "completed_grid_ids": [
+    "G01",
+    "G02",
+    "G03",
+    "G04",
+    "G05",
+    "G06"
+  ],
+  "fits_completed": 72,
+  "current_grid_id": "G06",
+  "condition": null,
+  "seed": null,
+  "epoch": null,
+  "phase": "complete",
+  "task_id": "T2",
+  "utc": "2026-11-14T22:45:30.420796+00:00",
+  "study_key": "2cd003b6b7db",
+  "subject": 1,
+  "total_grids": 6,
+  "total_fits": 72,
+  "official_test_evaluated": false,
+  "dropout": 0.5,
+  "weight_decay": 0.01,
+  "max_epochs": 80,
+  "current_run_directory": "20261114_224056_292695_d519460f37",
+  "loss": 3.8767292499542236,
+  "best_validation_R1": 0.16,
+  "run_directories": [
+    "20261114_221826_147401_f898cbdc8e",
+    "20261114_222251_220337_6b224619bd",
+    "20261114_222726_450106_08ff3aa142",
+    "20261114_223156_855303_23e99be161",
+    "20261114_223623_648179_8799be5c04",
+    "20261114_224056_292695_d519460f37"
+  ],
+  "selected_grid_id": "G04",
+  "search_wall_seconds": 2233.7802045480003,
+  "backup_manifest": "T2_general/T2_2cd003b6b7db_backup_manifest.json"
+}

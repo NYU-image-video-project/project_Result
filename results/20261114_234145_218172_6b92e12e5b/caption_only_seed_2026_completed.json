@@ -1,0 +1,19 @@
+{
+  "grid_id": "G01",
+  "dropout": 0.25,
+  "weight_decay": 0.001,
+  "initial_state_sha256": "cb14f0151be7a6b00b5f639aa1fab60d5e16132d6dfb6e1a8dd6edb5fc338243",
+  "protocol_key": "6b92e12e5b36f3a9549548f4629d52262d766e938b1b99a086ab50492ca8e0e1",
+  "subject": 2,
+  "condition": "caption_only",
+  "seed": 2026,
+  "best_epoch": 15,
+  "epochs_completed": 40,
+  "validation_R@1": 0.06,
+  "validation_R@5": 0.19,
+  "validation_MRR": 0.1433627343652812,
+  "training_seconds": 14.705054152000002,
+  "last_validation_R@1": 0.04,
+  "last_validation_MRR": 0.1197552832917521,
+  "final_training_loss": 3.5078723430633545
+}

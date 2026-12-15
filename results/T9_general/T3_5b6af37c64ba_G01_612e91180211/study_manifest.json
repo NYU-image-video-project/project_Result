@@ -1,0 +1,101 @@
+{
+  "task_id": "T9",
+  "partition": "validation",
+  "source_task": "T3",
+  "source_study": "5b6af37c64ba",
+  "source_backup_sha256": "51481aed6b4913e6087305a93f43f75165fefb4a768d8b9dbd975601ff74984e",
+  "training_definitions_study": "5b6af37c64ba",
+  "training_definitions_backup_sha256": "51481aed6b4913e6087305a93f43f75165fefb4a768d8b9dbd975601ff74984e",
+  "runner_sha256": "9b50ea298cb6fe38c6fe58ab123da460bcdbbc9f2b3603431efaac9655a89b45",
+  "subjects": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "conditions": [
+    "image_only",
+    "caption_only",
+    "joint_caption",
+    "joint_class",
+    "caption_only_blip2",
+    "joint_caption_blip2"
+  ],
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "grid_id": "G01",
+  "encoder": "mlp",
+  "runtime": {
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "precision": "torch.bfloat16",
+    "python": "3.9.18 (main, Sep 11 2023, 13:41:44) \n[GCC 11.2.0]",
+    "torch": "2.7.1+cu126",
+    "cuda": "12.6",
+    "numpy": "2.0.2"
+  },
+  "cnn_runtime": {
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "precision": "torch.bfloat16",
+    "python": "3.11.18 (main, Oct 26 2026, 18:19:35) [GCC 14.3.0]",
+    "torch": "2.7.1+cu118",
+    "torchvision": "0.22.1+cu118",
+    "open_clip_torch": "3.3.0",
+    "transformers": "4.57.6",
+    "huggingface_hub": "0.36.0",
+    "numpy": "2.4.6"
+  },
+  "source_protocols": {
+    "1": "d49d7877dd1c9fe6ef3ca80e59e603d08242efcb564978b6e1d729bd7103d932",
+    "2": "e177c2378efd9c59d2f6e4c7663740ae444fe8002886a54b0394f8f27484db9a",
+    "3": "9b1d039681ebef3f3c8086d915e28310fde2ff0ed6780d84793b10dcbe3d5ecf",
+    "4": "2abb8e89c069381ea70ac5a51063898c025d06639b1a3af51df97b8434fc3b63",
+    "5": "0254c9a8d1f96fbefe68d666cad6811d9b15d61078140f548396300f02f8d511"
+  },
+  "source_config": {
+    "implementation_version": "project-v5-T3",
+    "split_seed": 2026,
+    "n_train_concepts": 1454,
+    "n_val_concepts": 200,
+    "seeds": [
+      2026,
+      2027,
+      2028
+    ],
+    "tmin": 0.0,
+    "tmax": 0.8,
+    "encoder": "cnn",
+    "eeg_width": 32,
+    "dropout": 0.25,
+    "batch_size": 256,
+    "epochs": 80,
+    "min_epochs": 30,
+    "eval_every": 5,
+    "patience_checks": 5,
+    "lr": 0.001,
+    "min_lr": 1e-05,
+    "weight_decay": 0.001,
+    "temperature": 0.07,
+    "grad_clip": 1.0,
+    "clip_model": "ViT-B-32",
+    "clip_repo": "laion/CLIP-ViT-B-32-laion2B-s34B-b79K",
+    "clip_revision": "1a25a446712ba5ee05982a381eed697ef9b435cf",
+    "blip_repo": "Salesforce/blip-image-captioning-base",
+    "blip_revision": "82a37760796d32b1411fe092ab5d4e227313294b",
+    "blip2_repo": "Salesforce/blip2-flan-t5-xl",
+    "blip2_revision": "0eb0d3b46c14c1f8c7680bca2693baafdb90bb28",
+    "caption_max_new_tokens": 24,
+    "clip_batch_size": 64,
+    "caption_batch_size": 32,
+    "blip2_caption_batch_size": 16,
+    "caption_audit_images": 100,
+    "caption_audit_seed": 2026,
+    "feature_workers": 0
+  },
+  "official_test_evaluated": false,
+  "status": "complete",
+  "fits_completed": 90
+}

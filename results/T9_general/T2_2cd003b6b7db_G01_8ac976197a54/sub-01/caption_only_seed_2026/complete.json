@@ -1,0 +1,32 @@
+{
+  "identity": {
+    "run_key": "8ac976197a54502573e174675829e9eaad170ee7afd5a9c17f3b03563d67f826",
+    "subject": 1,
+    "condition": "caption_only",
+    "seed": 2026
+  },
+  "files": {
+    "best.pt": {
+      "bytes": 3849293,
+      "sha256": "916989c83584eb9410dc1da1b305b866592b9343f68a72a2fc4384bc016a8980"
+    },
+    "history.csv": {
+      "bytes": 1850,
+      "sha256": "e7739bcf919dffb35c202791fee3fd8ca552d49eca3dd1a7d34e523c37f16677"
+    },
+    "validation_predictions.npz": {
+      "bytes": 150629,
+      "sha256": "5195c9243c5b0a172238ce8283bc42fe7943232b0354204e67e510435d8f0fbd"
+    }
+  },
+  "result": {
+    "best_epoch": 10,
+    "epochs_completed": 35,
+    "training_seconds": 9.522045153000022,
+    "parameter_count": 961536,
+    "initial_state_sha256": "f661e8eec1eb58908dab12f52959b4c132a784035001f427c7d7b13531e4dd11",
+    "mlp_R@1": 0.085,
+    "mlp_R@5": 0.19,
+    "mlp_MRR": 0.16449052626973157
+  }
+}

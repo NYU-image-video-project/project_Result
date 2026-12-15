@@ -1,0 +1,4 @@
+rating_set,field,paired_items,only_blip_1,only_blip2_1,mcnemar_exact_p,better_direction
+ratings_jc14141,object_correct,100,0,14,0.0001220703125,higher is better
+ratings_jc14141,attribute_correct,100,15,18,0.7283324808813632,higher is better
+ratings_jc14141,hallucination,100,13,8,0.38331031799316406,lower is better

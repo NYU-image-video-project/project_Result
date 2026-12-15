@@ -1,0 +1,100 @@
+{
+  "primary_rating_set": "ratings_jc14141",
+  "rating_sets": [
+    "ratings_jc14141"
+  ],
+  "items": 100,
+  "rates": [
+    {
+      "rating_set": "ratings_jc14141",
+      "field": "object_correct",
+      "captioner": "blip",
+      "n": 100,
+      "count_1": 86,
+      "rate": 0.86,
+      "ci95_low": 0.7786281178903616,
+      "ci95_high": 0.9147365634006086
+    },
+    {
+      "rating_set": "ratings_jc14141",
+      "field": "object_correct",
+      "captioner": "blip2",
+      "n": 100,
+      "count_1": 100,
+      "rate": 1.0,
+      "ci95_low": 0.9630065017930143,
+      "ci95_high": 1.0
+    },
+    {
+      "rating_set": "ratings_jc14141",
+      "field": "attribute_correct",
+      "captioner": "blip",
+      "n": 100,
+      "count_1": 80,
+      "rate": 0.8,
+      "ci95_low": 0.7111708344068411,
+      "ci95_high": 0.8666330666689676
+    },
+    {
+      "rating_set": "ratings_jc14141",
+      "field": "attribute_correct",
+      "captioner": "blip2",
+      "n": 100,
+      "count_1": 83,
+      "rate": 0.83,
+      "ci95_low": 0.7445199523239887,
+      "ci95_high": 0.8910643388594006
+    },
+    {
+      "rating_set": "ratings_jc14141",
+      "field": "hallucination",
+      "captioner": "blip",
+      "n": 100,
+      "count_1": 13,
+      "rate": 0.13,
+      "ci95_low": 0.07757167427240512,
+      "ci95_high": 0.20980351440076428
+    },
+    {
+      "rating_set": "ratings_jc14141",
+      "field": "hallucination",
+      "captioner": "blip2",
+      "n": 100,
+      "count_1": 8,
+      "rate": 0.08,
+      "ci95_low": 0.041093461484380624,
+      "ci95_high": 0.14998107700948735
+    }
+  ],
+  "paired_tests": [
+    {
+      "rating_set": "ratings_jc14141",
+      "field": "object_correct",
+      "paired_items": 100,
+      "only_blip_1": 0,
+      "only_blip2_1": 14,
+      "mcnemar_exact_p": 0.0001220703125,
+      "better_direction": "higher is better"
+    },
+    {
+      "rating_set": "ratings_jc14141",
+      "field": "attribute_correct",
+      "paired_items": 100,
+      "only_blip_1": 15,
+      "only_blip2_1": 18,
+      "mcnemar_exact_p": 0.7283324808813632,
+      "better_direction": "higher is better"
+    },
+    {
+      "rating_set": "ratings_jc14141",
+      "field": "hallucination",
+      "paired_items": 100,
+      "only_blip_1": 13,
+      "only_blip2_1": 8,
+      "mcnemar_exact_p": 0.38331031799316406,
+      "better_direction": "lower is better"
+    }
+  ],
+  "agreement": [],
+  "note": "Wilson 95% intervals; exact two-sided McNemar test over images. Use the adjudicated (--final) sheet as the reported result when two raters are available."
+}

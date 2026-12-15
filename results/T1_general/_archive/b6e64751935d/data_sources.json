@@ -1,0 +1,86 @@
+{
+  "sub-01.zip": {
+    "name": "sub-01.zip",
+    "url": "https://osf.io/download/nb8wr/",
+    "bytes": 1071722467,
+    "sha256": "f25d5ea30ba6811edd7ebd460d7b271edaf527b6920ab2d3d6e7950e9ee9639f"
+  },
+  "sub-02.zip": {
+    "name": "sub-02.zip",
+    "url": "https://osf.io/download/u43p5/",
+    "bytes": 1071516660,
+    "sha256": "e1eba2d74009c6dd41becf53d84b8d47532103b41110a5855e7e286bcca6fe41"
+  },
+  "sub-03.zip": {
+    "name": "sub-03.zip",
+    "url": "https://osf.io/download/fy4n6/",
+    "bytes": 1071567672,
+    "sha256": "ec12b31410b8161f5b274b4c61890a615e5fdbb5e58e6e9325a0188272daa936"
+  },
+  "sub-04.zip": {
+    "name": "sub-04.zip",
+    "url": "https://osf.io/download/py8jz/",
+    "bytes": 1071421033,
+    "sha256": "eec31590d21248d9cc8caf3b93f5711b2c24540f080eab4f83f152155f5a6eb5"
+  },
+  "sub-05.zip": {
+    "name": "sub-05.zip",
+    "url": "https://osf.io/download/2cn7v/",
+    "bytes": 1072655693,
+    "sha256": "d353e154e840ff9c07b2de19db2105626df4bc556313365cff392dd56d8df40e"
+  },
+  "sub-06.zip": {
+    "name": "sub-06.zip",
+    "url": "https://osf.io/download/bd83f/",
+    "bytes": 1072667739,
+    "sha256": "2aa40414e495b44e57ab98c345b19085c769d14b4ba3704ba6fdf99dfc40060f"
+  },
+  "sub-07.zip": {
+    "name": "sub-07.zip",
+    "url": "https://osf.io/download/mw8hr/",
+    "bytes": 1071671310,
+    "sha256": "729cf0136b1c4e0cdfecd79a7a0c25fb2a741a7baed9d775cfb8ed1507bb8ff4"
+  },
+  "sub-08.zip": {
+    "name": "sub-08.zip",
+    "url": "https://osf.io/download/n9bzm/",
+    "bytes": 1071848309,
+    "sha256": "8198700e52ae0cde35bde7cd8b7f574573e0d76040b65d50191e41a607f02b33"
+  },
+  "sub-10.zip": {
+    "name": "sub-10.zip",
+    "url": "https://osf.io/download/8fyu9/",
+    "bytes": 1071595380,
+    "sha256": "6cd7111bbd8d62d29b05abe0533fa6bca8f634ef85ce9c19ae8ab0a853681094"
+  },
+  "sub-09.zip": {
+    "name": "sub-09.zip",
+    "url": "https://osf.io/download/fv6jz/",
+    "bytes": 1071469818,
+    "sha256": "7c5a67083e5c5b73f2d2ede03d7e76f082f6d61ae4f74ec08783ce5841b0604b"
+  },
+  "THINGS_EEG2_image_LICENSE.txt": {
+    "name": "THINGS_EEG2_image_LICENSE.txt",
+    "url": "https://osf.io/download/3765v/",
+    "bytes": 3159,
+    "sha256": "ea94c104d2319aa65d82f4b179531141d3ec1483547826c3a72cfd45015673dc"
+  },
+  "test_images.zip": {
+    "name": "test_images.zip",
+    "url": "https://osf.io/download/znu7b/",
+    "bytes": 8129948,
+    "sha256": "57ed472cd88f68ccf88e9ecbadf3da91ac222d8548684d5680be95bcf47ec14a"
+  },
+  "training_images.zip": {
+    "name": "training_images.zip",
+    "url": "https://osf.io/download/3v527/",
+    "bytes": 655039265,
+    "sha256": "dc9cc627141ba230641f729f84b80eb01f0a963d288c971eefcf76b4a7581f3a"
+  },
+  "image_metadata.npy": {
+    "name": "image_metadata.npy",
+    "url": "https://osf.io/download/qkgtf/",
+    "bytes": 656579,
+    "sha256": "681a75633c59a356a66ca19a277429c1d48a00a98405ff96e53ee0b9f00b397c"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "task_id": "T2",
+  "study_key": "0fec4844727f",
+  "subject": 1,
+  "base_config": {
+    "implementation_version": "project-v3-T2",
+    "split_seed": 2026,
+    "n_train_concepts": 1454,
+    "n_val_concepts": 200,
+    "seeds": [
+      2026,
+      2027,
+      2028
+    ],
+    "tmin": 0.0,
+    "tmax": 0.8,
+    "encoder": "cnn",
+    "eeg_width": 32,
+    "dropout": 0.25,
+    "batch_size": 256,
+    "epochs": 80,
+    "min_epochs": 30,
+    "eval_every": 5,
+    "patience_checks": 5,
+    "lr": 0.001,
+    "min_lr": 1e-05,
+    "weight_decay": 0.001,
+    "temperature": 0.07,
+    "grad_clip": 1.0,
+    "clip_model": "ViT-B-32",
+    "clip_repo": "laion/CLIP-ViT-B-32-laion2B-s34B-b79K",
+    "clip_revision": "1a25a446712ba5ee05982a381eed697ef9b435cf",
+    "captioner": "blip",
+    "blip_revision": "82a37760796d32b1411fe092ab5d4e227313294b",
+    "blip2_revision": "0eb0d3b46c14c1f8c7680bca2693baafdb90bb28",
+    "caption_max_new_tokens": 24,
+    "clip_batch_size": 64,
+    "caption_batch_size": 32,
+    "feature_workers": 0
+  },
+  "regularization_grid": [
+    {
+      "grid_id": "G01",
+      "index": 1,
+      "dropout": 0.25,
+      "weight_decay": 0.001
+    },
+    {
+      "grid_id": "G02",
+      "index": 2,
+      "dropout": 0.25,
+      "weight_decay": 0.01
+    },
+    {
+      "grid_id": "G03",
+      "index": 3,
+      "dropout": 0.4,
+      "weight_decay": 0.001
+    },
+    {
+      "grid_id": "G04",
+      "index": 4,
+      "dropout": 0.4,
+      "weight_decay": 0.01
+    },
+    {
+      "grid_id": "G05",
+      "index": 5,
+      "dropout": 0.5,
+      "weight_decay": 0.001
+    },
+    {
+      "grid_id": "G06",
+      "index": 6,
+      "dropout": 0.5,
+      "weight_decay": 0.01
+    }
+  ],
+  "conditions": [
+    "image_only",
+    "caption_only",
+    "joint_caption",
+    "joint_class"
+  ],
+  "expected_fits": 72,
+  "runtime": {
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "precision": "torch.bfloat16",
+    "python": "3.9.18 (main, Sep 11 2023, 13:41:44) \n[GCC 11.2.0]",
+    "torch": "2.7.1+cu126",
+    "torchvision": "0.22.1+cu126",
+    "open_clip_torch": "3.3.0",
+    "transformers": "4.57.6",
+    "huggingface_hub": "0.36.2",
+    "numpy": "2.0.2"
+  },
+  "build_code_sha256": "95763aaff104dd2edb7e8351a916b5d53a4b62f684774b4c4ce439d1f9d60988",
+  "checkpoint_rule": "validation image-gallery R@1; MRR tie-breaker (same rule as T1)",
+  "selection_rule": "maximize mean of the 4 condition-wise validation MRR means, each over all 3 seeds",
+  "baseline_strategy": "rerun G01 in this study; historical T1 is reference only",
+  "historical_T1_reference": {
+    "run_id": "T1-subT002",
+    "run_directory": "20261114_063420_074378_fb9b0d5485",
+    "source_csv": "results/T1_general/T1_b6e64751935d_results_per_seed.csv",
+    "source_sha256": "591950b08002d22850c6c008930e6ef6173c558bd637916ecf1d02a08cf41077",
+    "code_sha256": "4218c964bb0d0d9e55607a7039fa7ac5f981413e10bf921c59929d6bc0b6542e",
+    "note": "Historical reference only; all 6 T2 groups, including G01, are trained in the current environment."
+  },
+  "official_test_evaluated": false
+}

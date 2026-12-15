@@ -1,0 +1,15 @@
+{
+  "protocol_key": "a2d552e83a19860a378786ad7a9537b290848fc91990a6b6b98940a4032610f6",
+  "subject": 2,
+  "condition": "caption_only",
+  "seed": 2026,
+  "best_epoch": 15,
+  "epochs_completed": 40,
+  "validation_R@1": 0.06,
+  "validation_R@5": 0.19,
+  "validation_MRR": 0.14324413786895213,
+  "training_seconds": 13.1709661900004,
+  "last_validation_R@1": 0.04,
+  "last_validation_MRR": 0.11917111169195961,
+  "final_training_loss": 3.50775146484375
+}

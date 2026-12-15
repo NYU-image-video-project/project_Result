@@ -1,0 +1,266 @@
+{
+  "layout_version": 2,
+  "migration_utc": "2026-11-14T07:49:26.695020+00:00",
+  "study_key": "b6e64751935d",
+  "task_id": "T1",
+  "source_directory": "/Users/wuhongda/Downloads/results",
+  "manifest_paths_relative_to": "results/",
+  "original_manifest_preserved": true,
+  "original_manifest": "T1_general/T1_b6e64751935d_backup_manifest.json",
+  "path_mapping": {
+    "T1_b6e64751935d_*": "T1_general/T1_b6e64751935d_*",
+    "_archive/": "T1_general/_archive/",
+    "subject_run_directories": "unchanged"
+  },
+  "moved_files": [
+    {
+      "original_path": "T1_b6e64751935d_across_subject_summary.csv",
+      "local_path": "T1_general/T1_b6e64751935d_across_subject_summary.csv",
+      "bytes": 841,
+      "sha256": "af9531ebc76dae7efe7c988f7fec7e64c9cf94d86fa859071df39fbf07742969"
+    },
+    {
+      "original_path": "T1_b6e64751935d_backup_manifest.json",
+      "local_path": "T1_general/T1_b6e64751935d_backup_manifest.json",
+      "bytes": 70529,
+      "sha256": "fa04a372685cf86aca7129fb6f3e74235cead0b27993a8837358745d0bc09bdb"
+    },
+    {
+      "original_path": "T1_b6e64751935d_curve_review.csv",
+      "local_path": "T1_general/T1_b6e64751935d_curve_review.csv",
+      "bytes": 5600,
+      "sha256": "7f723804671d3e724e4f57f5279452ac8af17b3edd0f62f902a1947191f5bb7c"
+    },
+    {
+      "original_path": "T1_b6e64751935d_progress.json",
+      "local_path": "T1_general/T1_b6e64751935d_progress.json",
+      "bytes": 400,
+      "sha256": "5a2810532b38f76cdd8a919ca138ccec8be7d2f49d02177e6e54d2ca9349b288"
+    },
+    {
+      "original_path": "T1_b6e64751935d_results_per_seed.csv",
+      "local_path": "T1_general/T1_b6e64751935d_results_per_seed.csv",
+      "bytes": 13217,
+      "sha256": "591950b08002d22850c6c008930e6ef6173c558bd637916ecf1d02a08cf41077"
+    },
+    {
+      "original_path": "T1_b6e64751935d_run.log",
+      "local_path": "T1_general/T1_b6e64751935d_run.log",
+      "bytes": 5317,
+      "sha256": "0da14a59d0d31656a89b983f5a75914a8b45683fb63fe79ca734b0f9dbfd1c49"
+    },
+    {
+      "original_path": "T1_b6e64751935d_sub01_vs_T001.csv",
+      "local_path": "T1_general/T1_b6e64751935d_sub01_vs_T001.csv",
+      "bytes": 1354,
+      "sha256": "a412f1007669db094ca784c7779d384a138f28cc88b5dbb8891cd0de895c15c7"
+    },
+    {
+      "original_path": "T1_b6e64751935d_subject_summary.csv",
+      "local_path": "T1_general/T1_b6e64751935d_subject_summary.csv",
+      "bytes": 2891,
+      "sha256": "73d25c1c80b7c035243d059e3eb94ea4662682acfed8d761e5c9b28166ccfa37"
+    },
+    {
+      "original_path": "EXPORT_INFO.json",
+      "local_path": "T1_general/EXPORT_INFO.json",
+      "bytes": 5437,
+      "sha256": "49487a1fa3987b2a5f31a2351b656dab64ab2d36c9d1bfdc46e74cf6a644057c"
+    },
+    {
+      "original_path": "_archive/b6e64751935d/RESTORE.md",
+      "local_path": "T1_general/_archive/b6e64751935d/RESTORE.md",
+      "bytes": 944,
+      "sha256": "15db08ba4e91bcefa33be74e760e32db1b9dfa03de58aa98491b7b3f521b8c3f"
+    },
+    {
+      "original_path": "_archive/b6e64751935d/cache/captions_3e54fb93737c24cca583.json",
+      "local_path": "T1_general/_archive/b6e64751935d/cache/captions_3e54fb93737c24cca583.json",
+      "bytes": 1802038,
+      "sha256": "d1e84be095f6c75bba1fde5f507b3a06c83e199b38dd7915f017ee8e8def3b2f"
+    },
+    {
+      "original_path": "_archive/b6e64751935d/cache/clip_images_f43c5cacf6693d4a0833.npz",
+      "local_path": "T1_general/_archive/b6e64751935d/cache/clip_images_f43c5cacf6693d4a0833.npz",
+      "bytes": 22391599,
+      "sha256": "4723fd4c3d09a333c0d4f28cea67d80f6a8b970400b864ae1abff6f79fa85a19"
+    },
+    {
+      "original_path": "_archive/b6e64751935d/cache/clip_text_b8a7942ca23ac1f29c4d.npz",
+      "local_path": "T1_general/_archive/b6e64751935d/cache/clip_text_b8a7942ca23ac1f29c4d.npz",
+      "bytes": 21864517,
+      "sha256": "7f41a52bb2da92d3071a8c1e2d7dcb9e0680875dfde9d51540870474dcc9e763"
+    },
+    {
+      "original_path": "_archive/b6e64751935d/cache/eeg_average_853e40c6119bfa0ea73b.npz",
+      "local_path": "T1_general/_archive/b6e64751935d/cache/eeg_average_853e40c6119bfa0ea73b.npz",
+      "bytes": 83604853,
+      "sha256": "a60c18e4b5d1364eebf2b21c143ad199e22f75302df3b12cdaf43d25d27227ea"
+    },
+    {
+      "original_path": "_archive/b6e64751935d/cache/eeg_average_a4adcf54df969505c81a.npz",
+      "local_path": "T1_general/_archive/b6e64751935d/cache/eeg_average_a4adcf54df969505c81a.npz",
+      "bytes": 83666161,
+      "sha256": "928ffd3814bc16ab69929bb4fb0d73c6b2bd2feef1900d14328b6a5dc8b186ad"
+    },
+    {
+      "original_path": "_archive/b6e64751935d/cache/eeg_average_b60f6bdb9dfbe2f56192.npz",
+      "local_path": "T1_general/_archive/b6e64751935d/cache/eeg_average_b60f6bdb9dfbe2f56192.npz",
+      "bytes": 83570024,
+      "sha256": "f29e7eed074a76a57ccb8ceae225bbf17500d0a70215776893bbe6bf7aa7561b"
+    },
+    {
+      "original_path": "_archive/b6e64751935d/cache/eeg_average_bf5bdef567a7b2513c0c.npz",
+      "local_path": "T1_general/_archive/b6e64751935d/cache/eeg_average_bf5bdef567a7b2513c0c.npz",
+      "bytes": 83623322,
+      "sha256": "fae7e40d18fb135d4c0ae579259860bb71dc6a55698d1936d99cf2ebbdcdd6f1"
+    },
+    {
+      "original_path": "_archive/b6e64751935d/cache/eeg_average_eb124c1092611554c494.npz",
+      "local_path": "T1_general/_archive/b6e64751935d/cache/eeg_average_eb124c1092611554c494.npz",
+      "bytes": 83584345,
+      "sha256": "5d45063f0213c34e0a26d3a1763071289946cd2f43e7663bef94a8f7e3a9cd5c"
+    },
+    {
+      "original_path": "_archive/b6e64751935d/cache/t1_run_81dfdb7c5c5b79ecefa9c03326366af198a26e281af48303fe76f3a8a948b99d.json",
+      "local_path": "T1_general/_archive/b6e64751935d/cache/t1_run_81dfdb7c5c5b79ecefa9c03326366af198a26e281af48303fe76f3a8a948b99d.json",
+      "bytes": 58,
+      "sha256": "fcc71839ec86900c9c731cf453f64c8007e786fdf15bc958925d235ff486df6f"
+    },
+    {
+      "original_path": "_archive/b6e64751935d/cache/t1_run_85a1a7a0ed05c1f7fd5bd159a70c7f9b0c1ac8440446484fe0ceadaad6c8be6c.json",
+      "local_path": "T1_general/_archive/b6e64751935d/cache/t1_run_85a1a7a0ed05c1f7fd5bd159a70c7f9b0c1ac8440446484fe0ceadaad6c8be6c.json",
+      "bytes": 58,
+      "sha256": "ce1c85e9988185cea5c9ebc1242237c2f820686b97c7d33ab03abfd95d6c1a64"
+    },
+    {
+      "original_path": "_archive/b6e64751935d/cache/t1_run_a2d552e83a19860a378786ad7a9537b290848fc91990a6b6b98940a4032610f6.json",
+      "local_path": "T1_general/_archive/b6e64751935d/cache/t1_run_a2d552e83a19860a378786ad7a9537b290848fc91990a6b6b98940a4032610f6.json",
+      "bytes": 58,
+      "sha256": "184fe57f56340d701b6d67792a82451276ad55446de322a1c41d0f46aeadbf0d"
+    },
+    {
+      "original_path": "_archive/b6e64751935d/cache/t1_run_c51edfbc5cc278f839923450ffe62cd325f8523488be27d8eae440821853e5d9.json",
+      "local_path": "T1_general/_archive/b6e64751935d/cache/t1_run_c51edfbc5cc278f839923450ffe62cd325f8523488be27d8eae440821853e5d9.json",
+      "bytes": 58,
+      "sha256": "41397f0f0dba94e052d3852a44f4ff43b1935502171da06c85ec4d803e7bb46a"
+    },
+    {
+      "original_path": "_archive/b6e64751935d/cache/t1_run_fb9b0d5485e92b181a65b763a286ba63879ed5567fff901e9aebb20af81ab82a.json",
+      "local_path": "T1_general/_archive/b6e64751935d/cache/t1_run_fb9b0d5485e92b181a65b763a286ba63879ed5567fff901e9aebb20af81ab82a.json",
+      "bytes": 58,
+      "sha256": "c09217e984189ea2d106e972ad76aaa4978b03ecc78eeb6e699ca3227c5bbbb6"
+    },
+    {
+      "original_path": "_archive/b6e64751935d/data/THINGS_EEG2_image_LICENSE.txt",
+      "local_path": "T1_general/_archive/b6e64751935d/data/THINGS_EEG2_image_LICENSE.txt",
+      "bytes": 3159,
+      "sha256": "ea94c104d2319aa65d82f4b179531141d3ec1483547826c3a72cfd45015673dc"
+    },
+    {
+      "original_path": "_archive/b6e64751935d/data/image_metadata.npy",
+      "local_path": "T1_general/_archive/b6e64751935d/data/image_metadata.npy",
+      "bytes": 656579,
+      "sha256": "681a75633c59a356a66ca19a277429c1d48a00a98405ff96e53ee0b9f00b397c"
+    },
+    {
+      "original_path": "_archive/b6e64751935d/data_sources.json",
+      "local_path": "T1_general/_archive/b6e64751935d/data_sources.json",
+      "bytes": 2870,
+      "sha256": "db91126e43eea196da9ce4dd4f89749fe9f6ddeab93c1552dd9bf0ba5b4dceac"
+    },
+    {
+      "original_path": "_archive/b6e64751935d/run_settings.json",
+      "local_path": "T1_general/_archive/b6e64751935d/run_settings.json",
+      "bytes": 1547,
+      "sha256": "f4fcf0e8ab7ea539e367e495bd974397787172e13f4cf16bdae993f7e0298521"
+    },
+    {
+      "original_path": "_archive/b6e64751935d/source/project_ver2-T1.ipynb",
+      "local_path": "T1_general/_archive/b6e64751935d/source/project_ver2-T1.ipynb",
+      "bytes": 105228,
+      "sha256": "8f89ce0e47f4b480645377fcb92912363bdee2debb652ffc671cbb6033fd5db2"
+    }
+  ],
+  "local_export_status": "analysis_files_verified_checkpoints_excluded",
+  "verified_original_manifest_entries": 271,
+  "excluded_checkpoint_count": 75,
+  "excluded_files": [
+    "20261114_063420_074378_fb9b0d5485/caption_only_seed_2026_best.pt",
+    "20261114_063420_074378_fb9b0d5485/caption_only_seed_2027_best.pt",
+    "20261114_063420_074378_fb9b0d5485/caption_only_seed_2028_best.pt",
+    "20261114_063420_074378_fb9b0d5485/image_only_seed_2026_best.pt",
+    "20261114_063420_074378_fb9b0d5485/image_only_seed_2027_best.pt",
+    "20261114_063420_074378_fb9b0d5485/image_only_seed_2028_best.pt",
+    "20261114_063420_074378_fb9b0d5485/initial_seed_2026.pt",
+    "20261114_063420_074378_fb9b0d5485/initial_seed_2027.pt",
+    "20261114_063420_074378_fb9b0d5485/initial_seed_2028.pt",
+    "20261114_063420_074378_fb9b0d5485/joint_caption_seed_2026_best.pt",
+    "20261114_063420_074378_fb9b0d5485/joint_caption_seed_2027_best.pt",
+    "20261114_063420_074378_fb9b0d5485/joint_caption_seed_2028_best.pt",
+    "20261114_063420_074378_fb9b0d5485/joint_class_seed_2026_best.pt",
+    "20261114_063420_074378_fb9b0d5485/joint_class_seed_2027_best.pt",
+    "20261114_063420_074378_fb9b0d5485/joint_class_seed_2028_best.pt",
+    "20261114_063938_571686_a2d552e83a/caption_only_seed_2026_best.pt",
+    "20261114_063938_571686_a2d552e83a/caption_only_seed_2027_best.pt",
+    "20261114_063938_571686_a2d552e83a/caption_only_seed_2028_best.pt",
+    "20261114_063938_571686_a2d552e83a/image_only_seed_2026_best.pt",
+    "20261114_063938_571686_a2d552e83a/image_only_seed_2027_best.pt",
+    "20261114_063938_571686_a2d552e83a/image_only_seed_2028_best.pt",
+    "20261114_063938_571686_a2d552e83a/initial_seed_2026.pt",
+    "20261114_063938_571686_a2d552e83a/initial_seed_2027.pt",
+    "20261114_063938_571686_a2d552e83a/initial_seed_2028.pt",
+    "20261114_063938_571686_a2d552e83a/joint_caption_seed_2026_best.pt",
+    "20261114_063938_571686_a2d552e83a/joint_caption_seed_2027_best.pt",
+    "20261114_063938_571686_a2d552e83a/joint_caption_seed_2028_best.pt",
+    "20261114_063938_571686_a2d552e83a/joint_class_seed_2026_best.pt",
+    "20261114_063938_571686_a2d552e83a/joint_class_seed_2027_best.pt",
+    "20261114_063938_571686_a2d552e83a/joint_class_seed_2028_best.pt",
+    "20261114_064427_046402_81dfdb7c5c/caption_only_seed_2026_best.pt",
+    "20261114_064427_046402_81dfdb7c5c/caption_only_seed_2027_best.pt",
+    "20261114_064427_046402_81dfdb7c5c/caption_only_seed_2028_best.pt",
+    "20261114_064427_046402_81dfdb7c5c/image_only_seed_2026_best.pt",
+    "20261114_064427_046402_81dfdb7c5c/image_only_seed_2027_best.pt",
+    "20261114_064427_046402_81dfdb7c5c/image_only_seed_2028_best.pt",
+    "20261114_064427_046402_81dfdb7c5c/initial_seed_2026.pt",
+    "20261114_064427_046402_81dfdb7c5c/initial_seed_2027.pt",
+    "20261114_064427_046402_81dfdb7c5c/initial_seed_2028.pt",
+    "20261114_064427_046402_81dfdb7c5c/joint_caption_seed_2026_best.pt",
+    "20261114_064427_046402_81dfdb7c5c/joint_caption_seed_2027_best.pt",
+    "20261114_064427_046402_81dfdb7c5c/joint_caption_seed_2028_best.pt",
+    "20261114_064427_046402_81dfdb7c5c/joint_class_seed_2026_best.pt",
+    "20261114_064427_046402_81dfdb7c5c/joint_class_seed_2027_best.pt",
+    "20261114_064427_046402_81dfdb7c5c/joint_class_seed_2028_best.pt",
+    "20261114_064914_362973_c51edfbc5c/caption_only_seed_2026_best.pt",
+    "20261114_064914_362973_c51edfbc5c/caption_only_seed_2027_best.pt",
+    "20261114_064914_362973_c51edfbc5c/caption_only_seed_2028_best.pt",
+    "20261114_064914_362973_c51edfbc5c/image_only_seed_2026_best.pt",
+    "20261114_064914_362973_c51edfbc5c/image_only_seed_2027_best.pt",
+    "20261114_064914_362973_c51edfbc5c/image_only_seed_2028_best.pt",
+    "20261114_064914_362973_c51edfbc5c/initial_seed_2026.pt",
+    "20261114_064914_362973_c51edfbc5c/initial_seed_2027.pt",
+    "20261114_064914_362973_c51edfbc5c/initial_seed_2028.pt",
+    "20261114_064914_362973_c51edfbc5c/joint_caption_seed_2026_best.pt",
+    "20261114_064914_362973_c51edfbc5c/joint_caption_seed_2027_best.pt",
+    "20261114_064914_362973_c51edfbc5c/joint_caption_seed_2028_best.pt",
+    "20261114_064914_362973_c51edfbc5c/joint_class_seed_2026_best.pt",
+    "20261114_064914_362973_c51edfbc5c/joint_class_seed_2027_best.pt",
+    "20261114_064914_362973_c51edfbc5c/joint_class_seed_2028_best.pt",
+    "20261114_065343_674892_85a1a7a0ed/caption_only_seed_2026_best.pt",
+    "20261114_065343_674892_85a1a7a0ed/caption_only_seed_2027_best.pt",
+    "20261114_065343_674892_85a1a7a0ed/caption_only_seed_2028_best.pt",
+    "20261114_065343_674892_85a1a7a0ed/image_only_seed_2026_best.pt",
+    "20261114_065343_674892_85a1a7a0ed/image_only_seed_2027_best.pt",
+    "20261114_065343_674892_85a1a7a0ed/image_only_seed_2028_best.pt",
+    "20261114_065343_674892_85a1a7a0ed/initial_seed_2026.pt",
+    "20261114_065343_674892_85a1a7a0ed/initial_seed_2027.pt",
+    "20261114_065343_674892_85a1a7a0ed/initial_seed_2028.pt",
+    "20261114_065343_674892_85a1a7a0ed/joint_caption_seed_2026_best.pt",
+    "20261114_065343_674892_85a1a7a0ed/joint_caption_seed_2027_best.pt",
+    "20261114_065343_674892_85a1a7a0ed/joint_caption_seed_2028_best.pt",
+    "20261114_065343_674892_85a1a7a0ed/joint_class_seed_2026_best.pt",
+    "20261114_065343_674892_85a1a7a0ed/joint_class_seed_2027_best.pt",
+    "20261114_065343_674892_85a1a7a0ed/joint_class_seed_2028_best.pt"
+  ],
+  "note": "The original complete manifest describes the remote full archive before checkpoint exclusion and layout migration; it is not a claim that checkpoints exist in this local export."
+}

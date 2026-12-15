@@ -1,0 +1,72 @@
+{
+  "status": "selected_on_sub01_validation",
+  "task_id": "T2",
+  "study_key": "2cd003b6b7db",
+  "subject": 1,
+  "grid_id": "G04",
+  "config": {
+    "implementation_version": "project-v3-T2",
+    "split_seed": 2026,
+    "n_train_concepts": 1454,
+    "n_val_concepts": 200,
+    "seeds": [
+      2026,
+      2027,
+      2028
+    ],
+    "tmin": 0.0,
+    "tmax": 0.8,
+    "encoder": "cnn",
+    "eeg_width": 32,
+    "dropout": 0.4,
+    "batch_size": 256,
+    "epochs": 80,
+    "min_epochs": 30,
+    "eval_every": 5,
+    "patience_checks": 5,
+    "lr": 0.001,
+    "min_lr": 1e-05,
+    "weight_decay": 0.01,
+    "temperature": 0.07,
+    "grad_clip": 1.0,
+    "clip_model": "ViT-B-32",
+    "clip_repo": "laion/CLIP-ViT-B-32-laion2B-s34B-b79K",
+    "clip_revision": "1a25a446712ba5ee05982a381eed697ef9b435cf",
+    "captioner": "blip",
+    "blip_revision": "82a37760796d32b1411fe092ab5d4e227313294b",
+    "blip2_revision": "0eb0d3b46c14c1f8c7680bca2693baafdb90bb28",
+    "caption_max_new_tokens": 24,
+    "clip_batch_size": 64,
+    "caption_batch_size": 32,
+    "feature_workers": 0
+  },
+  "mean_four_conditions_validation_MRR": 0.24877543615694336,
+  "baseline_grid_id": "G01",
+  "baseline_MRR": 0.24039429779910815,
+  "delta_MRR_vs_contemporary_baseline": 0.008381138357835216,
+  "seed_average_delta_MRR": {
+    "2026": 0.011572142986265133,
+    "2027": 0.004414962771693953,
+    "2028": 0.009156309315546673
+  },
+  "seeds_with_positive_delta": 3,
+  "tie_break": "MRR ties within 1e-12 prefer G01, then declared grid order",
+  "selection_rule": "maximize mean of the 4 condition-wise validation MRR means, each over all 3 seeds",
+  "checkpoint_rule": "validation image-gallery R@1; MRR tie-breaker (same rule as T1)",
+  "applies_to_conditions": [
+    "image_only",
+    "caption_only",
+    "joint_caption",
+    "joint_class"
+  ],
+  "official_test_evaluated": false,
+  "frozen_for_final_test": false,
+  "confirmation_subjects_pending": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "recommendation": "candidate_pending_multisubject_and_statistical_confirmation",
+  "note": "The chosen setting is a sub-01 validation candidate, not evidence of significant improvement. Apply one shared pair to all conditions; do not use the official test to choose parameters."
+}

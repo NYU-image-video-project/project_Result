@@ -1,0 +1,40 @@
+{
+  "images": 14540,
+  "audit_key": "dee853e178c0",
+  "caption_keys": {
+    "blip": "5e6fb2b8f9caff024f610ced12f168b62939b204ab64607a77d9c1f9821bf738",
+    "blip2": "71ecb62b9c93fb8549c3522154e017823891431f5640970961dcf8d720eca8ad"
+  },
+  "rule": "caption contains the THINGS concept name (name hit) or its final noun (head hit) as a whole word, allowing simple plurals; synonyms and hypernyms count as misses",
+  "note": "Crude lexical check; 10 images per concept are not independent. The blinded manual audit is primary.",
+  "blip_name_hit_rate": 0.428060522696011,
+  "blip_name_hit_95ci_wilson": [
+    0.4200380185392107,
+    0.4361210295414995
+  ],
+  "blip_head_hit_rate": 0.45247592847317747,
+  "blip_head_hit_95ci_wilson": [
+    0.44439922839566953,
+    0.4605777335773426
+  ],
+  "blip_mean_words": 9.006740027510316,
+  "blip_unique_fraction": 0.900343878954608,
+  "blip2_name_hit_rate": 0.630949105914718,
+  "blip2_name_hit_95ci_wilson": [
+    0.6230720451610521,
+    0.6387569916021674
+  ],
+  "blip2_head_hit_rate": 0.6572214580467676,
+  "blip2_head_hit_95ci_wilson": [
+    0.6494659691379819,
+    0.6648938932783627
+  ],
+  "blip2_mean_words": 8.335075653370014,
+  "blip2_unique_fraction": 0.9542640990371389,
+  "name_hit_only_blip": 478,
+  "name_hit_only_blip2": 3428,
+  "name_hit_mcnemar_exact_p": 0.0,
+  "head_hit_only_blip": 477,
+  "head_hit_only_blip2": 3454,
+  "head_hit_mcnemar_exact_p": 0.0
+}
