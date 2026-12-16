@@ -40,4 +40,4 @@ python backup/ver3-T2/run_t2.py --work-dir "$WORK_DIR/t2-search"
 python backup/ver4-T2/run_t2.py --work-dir "$WORK_DIR/t2-confirm"
 ```
 
-The T1 and T2 runners regenerate the initialization files locally. The 60 T1 and 168 T2 trained checkpoints are unavailable. The pilot also lacks the original weights and per-query predictions. The retained CSVs support comparisons, and the launchers can train new models. For report citations, use the [midterm report](../Midterm_Report.pdf) and [final report](../Final_Report_ver4.pdf).
+The T1 and T2 runners regenerate the initialization files locally. The 60 T1 and 168 T2 trained checkpoints are unavailable. The pilot also lacks the original weights and per-query predictions. The retained CSVs support comparisons, and the launchers can train new models. For report citations, use the [midterm report](../Midterm_Report.pdf) and [final report](../Final_Report_ver5.pdf).

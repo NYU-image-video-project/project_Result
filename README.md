@@ -4,7 +4,7 @@
 
 Mentored by Chenqian Le.
 
-[Final report](Final_Report_ver4.pdf) · [Presentation](Final_Presentation.pptx) · [Midterm report](Midterm_Report.pdf) · [Results and run index](results/README.md) · [Code versions](backup/README.md)
+[Final report](Final_Report_ver5.pdf) · [Presentation](Final_Presentation.pptx) · [Midterm report](Midterm_Report.pdf) · [Results and run index](results/README.md) · [Code versions](backup/README.md)
 
 Can a caption help identify the photograph a person saw from their EEG? We trained a separate CNN for each of five THINGS-EEG2 participants and asked it to rank 200 photographs. **Training against image features alone gave the highest mean reciprocal rank (MRR) in both galleries.** BLIP-2 captions identified objects more accurately than BLIP-base captions, but the gain in retrieval MRR did not pass both statistical tests.
 

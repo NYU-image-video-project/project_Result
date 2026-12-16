@@ -2,7 +2,7 @@
 
 **Study `5b6af37c64ba` · December 7, 2026 (New York)**
 
-[Evaluation code](../../tools/run_t6.py) · [Statistics](../../tools/t5_statistics.py) · [T3 training records](../T3_general/README.md) · [Final report](../../Final_Report_ver4.pdf)
+[Evaluation code](../../tools/run_t6.py) · [Statistics](../../tools/t5_statistics.py) · [T3 training records](../T3_general/README.md) · [Final report](../../Final_Report_ver5.pdf)
 
 We fixed the protocol before opening the official test. The evaluation reused the 180 CNN checkpoints selected on validation. It involved no further training or checkpoint selection. G01 was the primary setting and G04 the sensitivity check. The MLP study used validation data only.
 
