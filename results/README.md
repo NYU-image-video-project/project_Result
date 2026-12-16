@@ -1,6 +1,6 @@
 # EEG-to-image retrieval results
 
-[Reproduction guide](../README.md#reproduce-the-results) · [Final report](../Final_Report_ver5.pdf) · [Midterm report](../Midterm_Report.pdf)
+[Reproduction guide](../README.md#reproduce-the-results) · [Final report](../Final%20Report.pdf) · [Midterm report](../Midterm_Report.pdf)
 
 **Image-only supervision ranked first by mean reciprocal rank (MRR)** under both regularization settings on validation and the official test. BLIP-2 improved object identification in captions, but the retrieval gain over BLIP-base did not pass both paired tests. The CNN also outperformed the MLP on mean validation MRR in all six conditions.
 
